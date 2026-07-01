@@ -1,0 +1,9 @@
+canonical_identifier: bkk:krp/KR6d0087/X/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6d0087_X_000-0563c, 'n': 0563c, ed: X, source_xml_id: X32.0621.0563c}
+  - {type: line-break, offset: 0, content: '', id: KR6d0087_X_000-0563c01, ed: X, 'n': 0563c01}
+  body: []
+  back: []
+hash: sha256:93fd6eb6c437854f96ab133aa9a7822741bb7cd4849aeb8166fa7614ae13952c

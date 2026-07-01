@@ -1,0 +1,132 @@
+canonical_identifier: bkk:krp/KR6d0087/v1
+canonical_location: https://kanripo.org/bkk/KR6d0087/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 法華經授手〔卷首〕
+  identifiers:
+    alt_id:
+    - X32n0621
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X32/X32n0621.xml
+    old_id: X32n0621
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0087_000.yaml, hash: 'sha256:9fdbab90102659940138fcc52b86f6ce70acf850febb608dcbd46082e2013c50'}
+  - {seq: 1, filename: KR6d0087_001.yaml, hash: 'sha256:5d86d591138c0aa8913db5623a6cbcb0e880d375fe52ebf8ab11d95ce7dd6de3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0087_001.markers.yaml, hash: 'sha256:a1cb468150cd8d34599fc121823066cc555be58b18b161caeeb36958465dba36'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0087_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 16408
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0087_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0087_X_001-mulu-2
+    span:
+    - body
+    - 270
+    - 270
+  label: No. 621-A 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0087_X_001-mulu-3
+    span:
+    - body
+    - 837
+    - 837
+  label: No. 621-B 雲峰禪師法華授手序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0087_X_001-mulu-4
+    span:
+    - body
+    - 1533
+    - 1533
+  label: No. 621-C 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0087_X_001-mulu-5
+    span:
+    - body
+    - 2331
+    - 2331
+  label: No. 621-D 法華授手序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0087_X_001-mulu-6
+    span:
+    - body
+    - 2824
+    - 2824
+  label: No. 621-E 妙法蓮華經授手緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0087_X_001-mulu-7
+    span:
+    - body
+    - 3812
+    - 3812
+  label: 凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0087_X_001-mulu-8
+    span:
+    - body
+    - 4478
+    - 4478
+  label: No. 621-F 妙法蓮華經大意
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0087_X_001-mulu-9
+    span:
+    - body
+    - 11199
+    - 11199
+  label: No. 621-G 妙法蓮華經授手弘傳序
+  type: mulu
+  level: 1
+hash: sha256:fae53a88ef203df90fa077b0e6913aeccf2fac657e1d17a6f11b824db0c053dc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
