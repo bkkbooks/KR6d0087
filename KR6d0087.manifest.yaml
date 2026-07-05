@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6d0087_000.yaml, hash: 'sha256:9fdbab90102659940138fcc52b86f6ce70acf850febb608dcbd46082e2013c50'}
-  - {seq: 1, filename: KR6d0087_001.yaml, hash: 'sha256:5d86d591138c0aa8913db5623a6cbcb0e880d375fe52ebf8ab11d95ce7dd6de3'}
+  - {seq: 1, filename: KR6d0087_001.yaml, hash: 'sha256:856cb3837574f61cdb2bcdf1fca5fb11318c79aa093b600041c44ca247d6d582'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6d0087_001.markers.yaml, hash: 'sha256:a1cb468150cd8d34599fc121823066cc555be58b18b161caeeb36958465dba36'}
+  - {seq: 0, role: markers, filename: assets/KR6d0087_000.markers.yaml, hash: 'sha256:cac011c2e4b3a06239c6cb5fb1195ae38a991236a3a38a3e9c0e836cd57968b3'}
+  - {seq: 1, role: markers, filename: assets/KR6d0087_001.markers.yaml, hash: 'sha256:117b46c17b0601de1c62d2e8916e459372387ebf6f6872bc976effd14ebbeed3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -126,7 +127,4 @@ table_of_contents:
   label: No. 621-G 妙法蓮華經授手弘傳序
   type: mulu
   level: 1
-hash: sha256:fae53a88ef203df90fa077b0e6913aeccf2fac657e1d17a6f11b824db0c053dc
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:fe9d7e74f1243c7ade1c0519e007edbbc887954c88c04c3bf6b13d56e05d3f5a
